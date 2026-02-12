@@ -1,0 +1,23 @@
+# API clients
+google-api-python-client==2.111.0
+requests==2.31.0
+
+# CLI
+click==8.1.7
+
+# Config
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# LLM (local Ollama)
+ollama==0.1.6
+
+# Terminal UI
+rich==13.7.0
+
+# Web dashboard
+streamlit>=1.31.0
+pandas>=2.1.0
+
+# Web scraping (optional)
+firecrawl-py>=0.0.16

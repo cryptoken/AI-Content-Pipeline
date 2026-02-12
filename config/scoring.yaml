@@ -1,0 +1,55 @@
+weights:
+  recency: 0.20
+  engagement: 0.25
+  demoability: 0.25
+  novelty: 0.20
+  accessibility: 0.10
+
+demoability_boost:
+  high:
+    - tutorial
+    - how to
+    - build
+    - create
+    - setup
+    - local
+    - self-host
+    - docker
+    - api
+  medium:
+    - tool
+    - framework
+    - library
+    - agent
+    - workflow
+  low:
+    - paper
+    - research
+    - theory
+    - benchmark
+
+known_concepts:
+  - chatgpt
+  - gpt-4
+  - stable diffusion
+  - midjourney
+  - basic rag
+  - langchain basics
+
+blocklist:
+  - crypto
+  - nft
+  - trading bot
+  - make money
+
+engagement:
+  youtube:
+    exceptional: 500000
+    high: 100000
+    medium: 25000
+    low: 10000
+  github:
+    exceptional: 5000
+    high: 1000
+    medium: 500
+    low: 100

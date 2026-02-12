@@ -1,0 +1,134 @@
+# YouTube channels to monitor
+youtube:
+  channels:
+    # AI Content Creators
+    - channel_id: "UCNF0LEQ2abMr0PAX3cfkAMg"
+      name: "AI Explained"
+      weight: 1.2
+    
+    - channel_id: "UCawZsQWqfGSbCI5yjkdVkTA"
+      name: "Matthew Berman"
+      weight: 1.2
+    
+    - channel_id: "UCJIfeSCssxSC_Dhc5s7woww"
+      name: "Matt Wolfe"
+      weight: 1.0
+    
+    # Microsoft Official Channels
+    - channel_id: "UCFtEEv80fQVKkD4h1PF-Xqw"
+      name: "Microsoft Developer"
+      weight: 1.3
+    
+    - channel_id: "UC0m-80FnNY2Qb7obvTL_2fA"
+      name: "Microsoft Azure"
+      weight: 1.3
+    
+    - channel_id: "UCkKMo3hHz_FDdsDYH0xHqfw"
+      name: "Microsoft Mechanics"
+      weight: 1.4
+    
+    - channel_id: "UCmyxyH54GnJ2HR4eBrBN_lw"
+      name: "Microsoft AI Skills"
+      weight: 1.3
+    
+    - channel_id: "UCuxoLT1EKJJZaEqrCrYjO9w"
+      name: "Microsoft Research"
+      weight: 1.2
+    
+    # Community - Microsoft AI focused
+    - channel_id: "UCj6JDEbMKGsXfD0I8TaG7Fw"
+      name: "Vinoth Rajendran - Learn Microsoft AI"
+      weight: 1.1
+  
+  search_queries:
+    # General AI
+    - "AI tutorial 2024"
+    - "local LLM"
+    - "AI agents"
+    - "MCP anthropic"
+    - "ollama tutorial"
+    - "LLM tools"
+    # Microsoft / Azure / Copilot
+    - "Microsoft Copilot tutorial"
+    - "Azure AI services"
+    - "Azure OpenAI"
+    - "Microsoft 365 Copilot"
+    - "Copilot Studio"
+    - "Azure AI Studio"
+    - "Power Automate AI"
+    - "Azure AI Foundry"
+    - "Semantic Kernel tutorial"
+    - "Copilot agents"
+  
+  min_views: 10000
+  days_back: 14
+
+# GitHub trending settings
+github:
+  topics:
+    # General AI/LLM
+    - "llm"
+    - "ai-agents"
+    - "langchain"
+    - "ollama"
+    - "local-ai"
+    - "mcp"
+    - "rag"
+    - "vector-database"
+    # Microsoft / Azure
+    - "azure-openai"
+    - "copilot"
+    - "semantic-kernel"
+    - "azure-ai"
+    - "microsoft-copilot"
+    - "azure-functions"
+    - "power-platform"
+  
+  languages:
+    - "python"
+    - "typescript"
+    - "csharp"
+  
+  min_stars: 100
+  time_range: "weekly"
+
+# Web sources to scrape with Firecrawl
+web:
+  sources:
+    # General AI Blogs
+    - name: "Anthropic Blog"
+      url: "https://www.anthropic.com/news"
+    
+    - name: "OpenAI Blog"
+      url: "https://openai.com/news/"
+    
+    - name: "Hugging Face Blog"
+      url: "https://huggingface.co/blog"
+    
+    - name: "AI News - VentureBeat"
+      url: "https://venturebeat.com/category/ai/"
+    
+    # Microsoft AI Blogs
+    - name: "Microsoft AI Blog"
+      url: "https://blogs.microsoft.com/ai/"
+    
+    - name: "Azure OpenAI Blog"
+      url: "https://azure.microsoft.com/en-us/blog/product/azure-openai/"
+    
+    - name: "Azure AI + ML Blog"
+      url: "https://azure.microsoft.com/en-us/blog/category/ai-machine-learning/"
+    
+    - name: "Microsoft 365 Copilot Blog"
+      url: "https://www.microsoft.com/en-us/microsoft-365/blog/product/microsoft-365-copilot/"
+    
+    - name: "M365 Copilot TechCommunity"
+      url: "https://techcommunity.microsoft.com/category/microsoft365copilot/blog/microsoft365copilotblog"
+    
+    - name: "Microsoft Copilot Blog"
+      url: "https://www.microsoft.com/en-us/microsoft-copilot/blog/"
+    
+    - name: "Microsoft Research Blog"
+      url: "https://www.microsoft.com/en-us/research/blog/"
+    
+    - name: "Azure AI Foundry Blog"
+      url: "https://techcommunity.microsoft.com/category/azure-ai-foundry/blog/azure-ai-foundry-blog/"
